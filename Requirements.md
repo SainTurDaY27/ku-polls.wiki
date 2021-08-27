@@ -1,0 +1,4 @@
+- Have the multiply choice of polls and surveys question about thing that need to be conduct in KU.
+- Be able to return and show the answer of previously summited choices.
+- Have the setting for automatic start and end date.
+- Can use multiple time (no limit) on surveys and viewing respond.

@@ -1,10 +1,10 @@
 ## Goal
-A working web app the displays poll questions, allows a visitor to select a poll question and choose a response from list of choices. Visitor can submit a choice, and a vote is recorded for that choice.
+A working web application the displays poll questions, allows a visitor to select a poll question and choose a response from list of choices. Visitor can submit a choice, and a vote is recorded for that choice.
 
 ## Feature
-1.
-2.
-3.
+1. It is a web application that can create a polls or a surveys with multiple choices.
+2. It is a web application that can set the start and end date.
+3. User can choose to see the previous answer and change them.
 
 ## Acceptance Criteria
 

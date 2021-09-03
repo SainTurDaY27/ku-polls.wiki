@@ -5,6 +5,7 @@ A working web application the displays poll questions, allows a visitor to selec
 1. It is a web application that can create a polls or a surveys with multiple choices.
 2. It is a web application that can set the start and end date.
 3. User can choose to see the previous answer and change them.
+4. User can see all of votes per choice in each polls.
 
 ## Acceptance Criteria
 

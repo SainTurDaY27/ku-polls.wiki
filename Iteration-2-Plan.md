@@ -13,3 +13,5 @@ Polls web application that display the end date for voting in each poll. Also ha
 2. All navigation link work correctly.
 3. All application passes all unit tests.
 4. All code committed to GitHub on the 'iteration2' branch and merged into 'master'.
+
+[[Home]]
